@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordic Japan Consulting｜デンマークと日本を結ぶビジネスサポート</title>
+<meta name="description" content="デンマークと日本をつなぐビジネスサポート。現地企業視察、市場調査、ビジネスマッチング、通訳・翻訳まで。日本企業のデンマーク進出を現地から支援します。">
+<meta name="keywords" content="デンマーク 現地サポート,デンマーク 企業視察,デンマーク 市場調査,デンマーク ビジネスコンサルティング,デンマーク 翻訳,デンマーク 通訳,デンマーク リサーチ,デンマーク ビジネスサポート">
+<meta property="og:title" content="Nordic Japan Consulting｜デンマークと日本を結ぶビジネスサポート">
+<meta property="og:description" content="デンマークでの企業視察・市場調査・マッチング・翻訳通訳を、現地から一貫サポート。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#13284b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2313284b'/><circle cx='44' cy='20' r='9' fill='%23c8102e'/><path d='M8 44 Q32 18 56 44' fill='none' stroke='%23fff' stroke-width='4'/><path d='M8 48 H56' stroke='%23fff' stroke-width='3'/></svg>">
+<style>
+:root{
+  --bg:#f8f5ef; --paper:#fffdf9; --navy:#13284b; --navy-2:#0c1c36; --red:#c8102e;
+  --ink:#172033; --ink2:#4b566b; --muted:#8a8f99; --line:#e3ddd2; --beige:#efe7da;
+  --serif:"Times New Roman","Yu Mincho","Hiragino Mincho ProN",serif;
+  --sans:"Helvetica Neue",Arial,"Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+  --max:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:15px; line-height:1.9; letter-spacing:.02em; -webkit-font-smoothing:antialiased}
+a{color:inherit; text-decoration:none}
+button{font-family:inherit; color:inherit; cursor:pointer}
+ul{margin:0; padding:0; list-style:none}
+img,svg{display:block; max-width:100%}
+:focus-visible{outline:3px solid var(--red); outline-offset:3px; border-radius:2px}
+.wrap{width:min(100% - 44px, var(--max)); margin-inline:auto}
+.eyebrow{display:inline-flex; align-items:center; gap:10px; margin:0 0 18px; font-size:10.5px; font-weight:700; letter-spacing:.26em; color:var(--red)}
+.eyebrow::before{content:""; width:22px; height:1px; background:var(--red)}
+.section{padding:98px 0; scroll-margin-top:70px}
+.sec-head{max-width:700px; margin-bottom:46px}
+.sec-head.center{margin-inline:auto; text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head h2{font-family:var(--serif); font-weight:500; font-size:clamp(1.75rem,3.3vw,2.6rem); line-height:1.45; letter-spacing:.03em; margin:0 0 12px}
+.sec-head p{margin:0; color:var(--ink2); font-size:14px}
+.reveal{opacity:1}
+html.js .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--d,0s)}
+html.js .reveal.in{opacity:1; transform:none}
+
+/* buttons */
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:14px 26px; border-radius:2px; font-size:12.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; border:1px solid var(--navy); transition:all .2s ease}
+.btn-primary{background:var(--navy); color:#fff}
+.btn-primary:hover{background:var(--red); border-color:var(--red)}
+.btn-line{background:transparent; color:var(--navy)}
+.btn-line:hover{background:var(--navy); color:#fff}
+.btn-block{width:100%}
+.btn small{font-size:10.5px; font-weight:600; letter-spacing:.04em; text-transform:none; opacity:.85}
+
+/* topline */
+.topline{background:var(--navy); color:rgba(255,255,255,.82); font-size:10.5px; letter-spacing:.18em; padding:8px 0; text-align:center}
+.topline b{color:#fff; font-weight:600}
+
+/* header */
+.head{position:sticky; top:0; z-index:80; background:rgba(248,245,239,.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); transition:background .2s ease, box-shadow .2s ease}
+.head.scrolled{background:rgba(255,253,249,.96); box-shadow:0 1px 0 var(--line)}
+.head-inner{display:flex; align-items:center; justify-content:space-between; gap:18px; padding:12px 0}
+.logo{display:flex; align-items:center; gap:10px}
+.logo-mark{width:42px; height:42px; border-radius:8px; background:var(--navy); display:grid; place-items:center; flex:0 0 auto}
+.logo-name{font-family:var(--serif); font-size:17px; line-height:1.15; letter-spacing:.1em}
+.logo-name small{display:block; font-family:var(--sans); font-size:8px; letter-spacing:.2em; color:var(--muted); margin-top:3px}
+.head nav{display:flex; align-items:center; gap:20px}
+.head nav a{font-size:11.5px; font-weight:700; color:var(--ink2); letter-spacing:.08em; padding:4px 0}
+.head nav a:hover{color:var(--red)}
+.head-right{display:flex; align-items:center; gap:10px}
+.lang-btn{border:1px solid var(--line); background:#fff; border-radius:2px; padding:7px 12px; font-size:11px; font-weight:700; letter-spacing:.14em; color:var(--ink2)}
+.lang-btn:hover{border-color:var(--red); color:var(--red)}
+.head .nav-cta{background:var(--navy); color:#fff; padding:10px 18px; font-size:11px; letter-spacing:.12em; border:0}
+.head .nav-cta:hover{background:var(--red); color:#fff}
+.menu-btn{display:none; width:42px; height:42px; border:1px solid var(--line); background:#fff; border-radius:2px; position:relative}
+.menu-btn span{position:absolute; left:11px; right:11px; height:1.6px; background:var(--ink); transition:transform .2s ease, opacity .2s ease}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:20px}.menu-btn span:nth-child(3){top:26px}
+.menu-btn.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:52px 0 64px; position:relative; overflow:hidden}
+.hero::before{content:""; position:absolute; right:-140px; top:-120px; width:480px; height:480px; border-radius:50%; background:radial-gradient(circle, rgba(239,231,218,.9), rgba(239,231,218,0) 65%); pointer-events:none}
+.hero-grid{position:relative; display:grid; grid-template-columns:1.05fr .95fr; gap:38px; align-items:center}
+.hero h1{font-family:var(--serif); font-weight:500; font-size:clamp(2.2rem,4.8vw,3.6rem); line-height:1.42; letter-spacing:.03em; margin:0 0 18px}
+.hero h1 span{color:var(--navy); border-bottom:2px solid var(--red); padding-bottom:2px}
+.hero .lead{color:var(--ink2); font-size:14px; max-width:520px; margin:0 0 26px}
+.hero-cta{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:34px}
+.hero-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border-top:1px solid var(--line); max-width:520px}
+.hero-stats div{padding:16px 12px 0 0}
+.hero-stats b{display:block; font-family:var(--serif); font-weight:500; font-size:24px; line-height:1.2; color:var(--navy)}
+.hero-stats span{font-size:10.5px; color:var(--muted); letter-spacing:.06em}
+.hero-art{position:relative}
+.hero-art .bpanel{background:var(--navy); border-radius:4px; overflow:hidden; box-shadow:0 30px 60px -40px rgba(13,29,56,.75)}
+.hero-art svg{width:100%; height:auto}
+.hero-caption{display:flex; justify-content:space-between; gap:10px; margin-top:10px; font-size:10px; letter-spacing:.18em; color:var(--muted); text-transform:uppercase}
+
+/* keyword bar */
+.kwbar{border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--paper)}
+.kwbar .wrap{display:flex; flex-wrap:wrap; justify-content:center; gap:8px 26px; padding:14px 0}
+.kwbar span{font-size:10.5px; letter-spacing:.1em; color:var(--ink2); font-weight:600}
+.kwbar span::after{content:"・"; color:var(--red); margin-left:26px}
+.kwbar span:last-child::after{display:none}
+
+/* services */
+.services{background:var(--paper); border-bottom:1px solid var(--line)}
+.svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border-top:1px solid var(--line); border-left:1px solid var(--line)}
+.svc{padding:30px 28px 32px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--paper); transition:background .2s ease; position:relative}
+.svc:hover{background:#fff}
+.svc .num{font-family:var(--serif); font-size:13px; color:var(--red); letter-spacing:.1em}
+.svc .ico{width:40px; height:40px; margin:14px 0 14px; color:var(--navy)}
+.svc h3{font-family:var(--serif); font-weight:600; font-size:19px; letter-spacing:.03em; margin:0 0 8px; line-height:1.5}
+.svc p{margin:0; font-size:12.5px; color:var(--ink2); line-height:1.95}
+
+/* about */
+.about-grid{display:grid; grid-template-columns:1.02fr .98fr; gap:44px; align-items:start}
+.about h2{font-family:var(--serif); font-weight:500; font-size:clamp(1.7rem,3.2vw,2.5rem); line-height:1.45; margin:0 0 14px; letter-spacing:.03em}
+.about p{color:var(--ink2); font-size:14px; margin:0 0 14px}
+.profile{margin-top:22px; border-top:1px solid var(--line)}
+.profile div{display:grid; grid-template-columns:92px 1fr; gap:14px; padding:12px 0; border-bottom:1px solid var(--line); font-size:13px}
+.profile dt{color:var(--muted); font-size:10.5px; letter-spacing:.14em; font-weight:700; padding-top:3px}
+.profile dd{margin:0; color:var(--ink)}
+.profile dd small{display:block; color:var(--muted); font-size:11px; margin-top:2px}
+.quote-card{background:var(--beige); padding:34px 30px; border-radius:3px; position:relative; margin-bottom:18px}
+.quote-card::before{content:"“"; position:absolute; left:18px; top:4px; font-family:Georgia,serif; font-size:70px; color:rgba(19,40,75,.16); line-height:1}
+.quote-card p{font-family:var(--serif); font-size:19px; line-height:1.85; color:var(--navy); margin:0 0 14px; position:relative}
+.quote-card span{font-size:11px; color:var(--muted); letter-spacing:.06em}
+.why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.why h4{font-size:12.5px; letter-spacing:.08em; margin:0 0 4px; color:var(--navy)}
+.why p{font-size:11.5px; margin:0; line-height:1.8}
+.why .wn{font-family:var(--serif); color:var(--red); font-size:13px; margin-bottom:6px}
+
+/* works */
+.works{background:var(--navy); color:#eaeef5}
+.works .sec-head h2{color:#fff}
+.works .sec-head p{color:rgba(234,238,245,.62)}
+.works .eyebrow{color:#ff6b7c}
+.works .eyebrow::before{background:#ff6b7c}
+.work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.16)}
+.work{background:var(--navy); padding:28px 28px 26px}
+.work .tag{font-size:9.5px; letter-spacing:.2em; color:#ff8a96; font-weight:700}
+.work h3{font-family:var(--serif); font-weight:500; font-size:19px; margin:8px 0 8px; letter-spacing:.03em; line-height:1.55}
+.work p{font-size:12.5px; color:rgba(234,238,245,.66); margin:0 0 12px; line-height:1.9}
+.work .result{font-size:10.5px; letter-spacing:.1em; color:#9fb3d1; text-transform:uppercase}
+
+/* reviews */
+.reviews{background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.rev-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.rev{background:var(--bg); border:1px solid var(--line); border-radius:3px; padding:26px 24px}
+.rev .stars{color:var(--red); letter-spacing:.18em; font-size:12px; margin-bottom:12px}
+.rev p{font-family:var(--serif); font-size:15px; line-height:1.95; margin:0 0 14px; color:var(--ink)}
+.rev span{font-size:10.5px; color:var(--muted); letter-spacing:.04em}
+.rev-note{text-align:center; font-size:11px; color:var(--muted); margin:16px 0 0}
+
+/* contact */
+.contact{background:var(--navy); color:#eaeef5; padding:92px 0}
+.contact-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:42px; align-items:start}
+.contact .eyebrow{color:#ff6b7c}
+.contact .eyebrow::before{background:#ff6b7c}
+.contact h2{font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,3.8vw,2.8rem); line-height:1.4; margin:0 0 12px; letter-spacing:.03em; color:#fff}
+.contact p{color:rgba(234,238,245,.7); font-size:13px; margin:0 0 18px}
+.c-info{border-top:1px solid rgba(255,255,255,.16)}
+.c-info div{display:grid; grid-template-columns:88px 1fr; gap:12px; padding:11px 0; border-bottom:1px solid rgba(255,255,255,.16); font-size:12.5px}
+.c-info dt{color:#9fb3d1; font-size:10px; letter-spacing:.16em; padding-top:3px}
+.c-info dd{margin:0; color:#eaeef5}
+.c-form{background:#fff; color:var(--ink); padding:28px 26px 24px; border-radius:3px}
+.c-form h3{font-family:var(--serif); font-size:18px; margin:0 0 4px; letter-spacing:.03em}
+.c-form .note{font-size:10.5px; color:var(--muted); margin:0 0 16px}
+.f-row{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.field{margin-bottom:14px}
+.field label{display:block; font-size:11px; font-weight:700; letter-spacing:.06em; margin-bottom:5px; color:var(--ink2)}
+.field label em{font-style:normal; color:var(--red); font-size:9.5px; margin-left:4px}
+.field input,.field select,.field textarea{width:100%; border:1px solid var(--line); border-radius:2px; padding:11px 12px; font-family:inherit; font-size:13.5px; color:var(--ink); background:#fdfcf9; outline:0; transition:border-color .15s ease}
+.field textarea{resize:vertical; min-height:88px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--navy)}
+.field input.invalid,.field select.invalid,.field textarea.invalid{border-color:#c8102e}
+.field .err{display:none; margin:4px 0 0; font-size:11px; color:var(--red)}
+.field .err.show{display:block}
+.form-success{display:none}
+.form-success.show{display:block}
+.form-success .ok{width:46px; height:46px; border-radius:50%; background:var(--navy); color:#fff; display:grid; place-items:center; font-size:22px; margin-bottom:10px}
+.form-success h4{font-family:var(--serif); font-size:20px; margin:0 0 6px}
+.form-success p{font-size:12px; color:var(--ink2); margin:0 0 12px}
+.form-success button{border:1px solid var(--line); background:#fff; border-radius:2px; padding:9px 16px; font-size:11.5px; font-weight:700}
+
+/* footer */
+.foot{background:var(--navy-2); color:#c9d4e6; padding:40px 0 22px}
+.foot-top{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; padding-bottom:22px; border-bottom:1px solid rgba(255,255,255,.14)}
+.foot .logo-name{color:#fff}
+.foot .logo-name small{color:rgba(255,255,255,.45)}
+.foot p{font-size:11.5px; color:rgba(201,212,230,.6); margin:10px 0 0; max-width:360px}
+.foot-nav{display:flex; flex-wrap:wrap; gap:8px 20px; font-size:11px; letter-spacing:.1em}
+.foot-nav a{color:rgba(201,212,230,.75)}
+.foot-nav a:hover{color:#fff}
+.foot-bottom{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding-top:14px; font-size:10px; letter-spacing:.06em; color:rgba(201,212,230,.42)}
+
+/* responsive */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr; gap:26px}
+  .hero-art{max-width:540px; margin-inline:auto; width:100%}
+  .about-grid{grid-template-columns:1fr; gap:28px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .rev-grid{grid-template-columns:1fr}
+  .work-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr; gap:28px}
+}
+@media (max-width:760px){
+  .menu-btn{display:block}
+  .head nav{position:fixed; top:64px; left:0; right:0; display:none; flex-direction:column; align-items:stretch; gap:0; background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:8px 22px 14px; z-index:70}
+  .head nav.open{display:flex}
+  .head nav a{padding:12px 2px; border-bottom:1px solid var(--line); font-size:13px}
+  .head nav a:last-child{border-bottom:0}
+  .head .nav-cta{text-align:center}
+  .head nav .nav-cta{display:block}
+  .section{padding:64px 0}
+  .svc-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.85rem}
+  .hero-stats b{font-size:19px}
+  .f-row{grid-template-columns:1fr; gap:0}
+  .kwbar span::after{margin-left:12px}
+  .kwbar .wrap{gap:6px 12px}
+  .hero-cta{flex-direction:column}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition-duration:.001ms !important; animation-duration:.001ms !important}
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1; transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topline">DENMARK <span aria-hidden="true">⇄</span> JAPAN — <b data-en="Business support from Copenhagen">コペンハーゲンから、日本企業のデンマーク進出をサポート</b></div>
+
+<header class="head" id="head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="Nordic Japan Consulting トップ">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 40 40"><circle cx="29" cy="11" r="5.5" fill="#c8102e"/><path d="M5 27 Q20 11 35 27" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M5 30 H35" stroke="#fff" stroke-width="2"/><path d="M13 30 V23 M20 30 V20.5 M27 30 V23" stroke="#fff" stroke-width="1.4" opacity=".8"/></svg>
+      </span>
+      <span class="logo-name">NORDIC JAPAN<small>CONSULTING</small></span>
+    </a>
+    <nav id="nav" aria-label="メインナビゲーション">
+      <a href="#services" data-en="Services">サービス</a>
+      <a href="#about" data-en="About">会社概要</a>
+      <a href="#works" data-en="Works">実績</a>
+      <a href="#reviews" data-en="Reviews">お客様の声</a>
+      <a href="#contact" data-en="Contact">お問い合わせ</a>
+      <a class="nav-cta btn" href="#contact" data-en="Free Consultation">無料相談</a>
+    </nav>
+    <div class="head-right">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="言語を切り替える">EN</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">DENMARK × JAPAN — BUSINESS BRIDGE</p>
+      <h1 id="heroTitle" data-en="Bridging <span>Japanese business</span><br>to Denmark, with confidence.">デンマークと日本のビジネスを、<br><span>確かな橋渡し</span>で。</h1>
+      <p class="lead" data-en="End-to-end local support for Japanese companies entering Denmark — from company visits and market research to business matching and interpreting.">日本企業のデンマーク進出・現地視察・リサーチを、現地コペンハーゲンから一貫してサポート。言葉も商習慣も違う市場で、信頼できる「現地の足場」をつくります。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contact" data-en="Book a free consultation">無料相談を申し込む</a>
+        <a class="btn btn-line" href="#services" data-en="Explore services">サービスを見る</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>Copenhagen</b><span data-en="Base in Denmark">拠点：デンマーク</span></div>
+        <div><b>6 <small style="font-size:12px;font-family:var(--sans);">services</small></b><span data-en="Visits, research, matching &amp; more">視察・調査・マッチング他</span></div>
+        <div><b>JP / EN</b><span data-en="Support in Japanese &amp; English">日本語・英語で対応</span></div>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="bpanel">
+        <svg viewBox="0 0 560 430" role="img" aria-label="日本とデンマークを結ぶ橋のイメージ">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3764"/><stop offset="1" stop-color="#0e2144"/></linearGradient>
+          </defs>
+          <rect width="560" height="430" fill="url(#sky)"/>
+          <g opacity=".35" stroke="#fff" stroke-width="1">
+            <path d="M0 80 H560 M0 140 H560 M0 200 H560 M0 260 H560 M0 320 H560"/>
+            <path d="M80 0 V430 M160 0 V430 M240 0 V430 M320 0 V430 M400 0 V430 M480 0 V430"/>
+          </g>
+          <circle cx="428" cy="112" r="58" fill="#c8102e"/>
+          <circle cx="428" cy="112" r="86" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1.4" stroke-dasharray="2 8"/>
+          <!-- bridge -->
+          <path d="M52 300 Q280 128 508 300" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M52 312 H508" stroke="#fff" stroke-width="4"/>
+          <g stroke="#fff" stroke-width="1.4" opacity=".65">
+            <path d="M110 299 V312 M160 262 V312 M210 232 V312 M260 213 V312 M308 213 V312 M358 232 V312 M408 262 V312 M458 299 V312"/>
+          </g>
+          <circle cx="52" cy="312" r="6" fill="#c8102e"/>
+          <circle cx="508" cy="312" r="6" fill="#fff"/>
+          <text x="52" y="352" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="4">COPENHAGEN</text>
+          <text x="458" y="352" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="4" text-anchor="end">TOKYO</text>
+          <text x="280" y="404" fill="rgba(255,255,255,.6)" font-family="Helvetica,Arial,sans-serif" font-size="9.5" letter-spacing="5" text-anchor="middle">8,700 KM — ONE BRIDGE</text>
+        </svg>
+      </div>
+      <div class="hero-caption">
+        <span data-en="A bridge between Japan and Denmark">日本とデンマークを結ぶ架け橋</span>
+        <span>NORDIC JAPAN CONSULTING</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEYWORD BAR -->
+<div class="kwbar">
+  <div class="wrap">
+    <span data-en="Denmark local support">デンマーク 現地サポート</span>
+    <span data-en="Company visits">デンマーク 企業視察</span>
+    <span data-en="Market research">デンマーク 市場調査</span>
+    <span data-en="Business consulting">デンマーク ビジネスコンサルティング</span>
+    <span data-en="Translation &amp; interpreting">デンマーク 翻訳・通訳</span>
+    <span data-en="Research">デンマーク リサーチ</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">SERVICES</p>
+      <h2 data-en="Six ways we support you">6つのサービス</h2>
+      <p data-en="Everything you need to build your business in Denmark — in Japanese, with local know-how.">デンマークでのビジネスに必要なことを、現地のネットワークと日本語でサポートします。</p>
+    </div>
+    <div class="svc-grid reveal">
+      <article class="svc">
+        <span class="num">01</span>
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34h28M10 34V18l10-8 10 8v16"/><path d="M17 34v-8h6v8"/><circle cx="30" cy="10" r="4"/></svg>
+        <h3 data-en="Company visits &amp; on-site support">企業視察・現地訪問サポート</h3>
+        <p data-en="We arrange visits to Danish companies and sites, set up appointments, and accompany your team as interpreters.">現地企業・店舗・施設の訪問手配からアポイント調整、同行通訳まで一貫して対応します。</p>
+      </article>
+      <article class="svc">
+        <span class="num">02</span>
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="10"/><path d="M26 26l8 8"/><path d="M13 18h10M18 13v10"/></svg>
+        <h3 data-en="Market research &amp; local insight">現地市場調査・リサーチ</h3>
+        <p data-en="Competitor studies, consumer trends and regulations — delivered as clear reports in Japanese.">競合調査、消費者トレンド、規制・制度のリサーチを、日本語のわかりやすいレポートにまとめます。</p>
+      </article>
+      <article class="svc">
+        <span class="num">03</span>
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="14" r="5"/><circle cx="27" cy="14" r="5"/><path d="M4 32c1-6 4-9 9-9s8 3 9 9M18 32c1-6 4-9 9-9s8 3 9 9"/></svg>
+        <h3 data-en="Business matching &amp; coordination">ビジネスマッチング・連絡調整</h3>
+        <p data-en="We identify partners, set up meetings, negotiate terms and act as your ongoing local contact.">デンマーク企業との面談設定、条件調整、継続的な連絡窓口を担当します。</p>
+      </article>
+      <article class="svc">
+        <span class="num">04</span>
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30l9-9 6 5 13-14"/><path d="M26 12h8v8"/></svg>
+        <h3 data-en="Local business consulting">現地ビジネスコンサルティング</h3>
+        <p data-en="Practical advice on market entry, partner selection and setting up local operations.">進出スキームの検討、パートナー選定、現地での運営立ち上げを現地目線で支援します。</p>
+      </article>
+      <article class="svc">
+        <span class="num">05</span>
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h20a4 4 0 014 4v6a4 4 0 01-4 4h-8l-7 6v-6h-5a4 4 0 01-4-4v-6a4 4 0 014-4z"/><path d="M14 19h10M19 14v10"/></svg>
+        <h3 data-en="Translation &amp; interpreting">翻訳・通訳</h3>
+        <p data-en="Translation and interpreting for meetings, visits and emails — Japanese ⇄ English &amp; Danish.">商談・視察・メールの翻訳、オンライン／現地での通訳（日本語 ⇄ 英語・デンマーク語）。</p>
+      </article>
+      <article class="svc">
+        <span class="num">06</span>
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="13"/><path d="M20 13v8l5 3"/></svg>
+        <h3 data-en="Other local support">その他の現地サポート</h3>
+        <p data-en="Travel coordination, schedules, unexpected trouble — ask us for the small things too.">渡航手配の相談、現地での日程組み、急なトラブル対応など、細かなこともお気軽に。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">ABOUT</p>
+      <h2 data-en="A small, hands-on team<br>between Japan and Denmark">日本とデンマークの、<br>小さな実行部隊。</h2>
+      <p data-en="We help Japanese companies turn 'we want to try Denmark' into a solid local footing — starting from a single visit or a short research brief.">日本企業の「デンマークで試してみたい」を、現地の足場づくりから一緒に進めます。まずは視察1回、リサーチ1本から。小さく始めて、確実に前に進めます。</p>
+      <div class="profile">
+        <div><dt data-en="COMPANY">会社名</dt><dd>Nordic Japan Consulting</dd></div>
+        <div><dt data-en="LOCATION">拠点</dt><dd data-en="Copenhagen, Denmark">デンマーク・コペンハーゲン<small data-en="Local network across Denmark">デンマーク全土のネットワーク</small></dd></div>
+        <div><dt data-en="FOCUS">主な対応</dt><dd data-en="Visits · Research · Matching · Interpreting">視察・市場調査・マッチング・翻訳通訳</dd></div>
+        <div><dt data-en="LANGUAGES">言語</dt><dd data-en="Japanese &amp; English (Danish via partner interpreters)">日本語・英語（デンマーク語は提携通訳が対応）</dd></div>
+        <div><dt data-en="REP.">代表</dt><dd data-en="Kenichi Sato (placeholder)">佐藤 健一（本デモでは仮名）</dd></div>
+      </div>
+    </div>
+    <div class="reveal" style="--d:.08s">
+      <div class="quote-card">
+        <p data-en="Building a dependable bridge between Japan and Denmark — leveraging local networks to turn your ambition into steady progress.">「日本とデンマークのあいだに、信頼できる橋を架ける。」<br>現地のネットワークを活かし、日本企業の挑戦を一歩ずつ形にします。</p>
+        <span data-en="Message from the representative (demo)">代表メッセージ（デモ）</span>
+      </div>
+      <div class="why-grid">
+        <div class="why"><div class="wn">01</div><h4 data-en="Local network">現地ネットワーク</h4><p data-en="Direct contacts across Danish business and public sectors.">デンマークの企業・団体との直接のつながり。</p></div>
+        <div class="why"><div class="wn">02</div><h4 data-en="One point of contact">日本語で一貫対応</h4><p data-en="From briefing to report, in Japanese.">ヒアリングから現地手配、報告まで日本語で。</p></div>
+        <div class="why"><div class="wn">03</div><h4 data-en="Small &amp; fast">小さく速く動く</h4><p data-en="Start with one visit or one research brief.">視察1回、調査1本からスモールスタート。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section class="section works" id="works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">WORKS</p>
+      <h2 data-en="Selected work">これまでの実績</h2>
+      <p data-en="Sample projects for this demo.">※以下はデモ用のサンプル事例です。</p>
+    </div>
+    <div class="work-grid reveal">
+      <article class="work">
+        <span class="tag">VISIT</span>
+        <h3 data-en="Food manufacturer — 5-day study visit">食品メーカー｜デンマーク企業視察 5日間</h3>
+        <p data-en="Arranged visits to three food producers near Copenhagen and supported three business meetings.">コペンハーゲン近郊の食品工場3社を訪問、商談3件を実施しました。</p>
+        <div class="result" data-en="Set-up, appointment &amp; interpreting">訪問手配・アポ調整・同行通訳</div>
+      </article>
+      <article class="work">
+        <span class="tag">RESEARCH</span>
+        <h3 data-en="Startup — market research">スタートアップ｜現地市場調査</h3>
+        <p data-en="Researched pricing and sales channels of 10 Nordic competitors and produced a market-entry brief.">北欧の競合10社の価格・販売チャネルを調査し、参入案を作成しました。</p>
+        <div class="result" data-en="Japanese report with recommendations">日本語レポート／参入提案</div>
+      </article>
+      <article class="work">
+        <span class="tag">MATCHING</span>
+        <h3 data-en="Furniture brand — trade fair matching">家具ブランド｜北欧展示会でのマッチング</h3>
+        <p data-en="Arranged seven meetings at a Nordic trade fair and reached terms with one distributor.">北欧展示会で7社と面談し、代理店1社と条件合意に至りました。</p>
+        <div class="result" data-en="Meeting set-up &amp; follow-up">面談設定・条件調整・フォロー</div>
+      </article>
+      <article class="work">
+        <span class="tag">INTERPRETER</span>
+        <h3 data-en="Municipality — Nordic study visit">自治体｜北欧視察コーディネート</h3>
+        <p data-en="Coordinated schedules, interpreting and debrief sessions for a local government study visit.">行政機関の視察日程・通訳・報告会を一括でコーディネートしました。</p>
+        <div class="result" data-en="Schedule, interpreting &amp; debrief">日程調整・通訳・報告会</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">REVIEWS</p>
+      <h2 data-en="What clients say">お客様の声</h2>
+      <p data-en="Rokotabi reviews can be added manually or via integration on the live site.">ロコタビに掲載のレビューは、正式サイトでは手動転載または連携で掲載できます。</p>
+    </div>
+    <div class="rev-grid reveal">
+      <article class="rev">
+        <div class="stars" aria-label="星5つ">★★★★★</div>
+        <p data-en="They listened carefully and put our ideas into words — even our first Denmark visit felt comfortable.">「丁寧なヒアリングで、こちらの想いを言語化してくれた。初めてのデンマーク訪問でも安心でした。」</p>
+        <span data-en="Food manufacturer, Overseas Division (demo)">食品メーカー・海外事業部 様（デモ）</span>
+      </article>
+      <article class="rev">
+        <div class="stars" aria-label="星5つ">★★★★★</div>
+        <p data-en="Fast research and easy-to-understand reports were a huge help.">「リサーチの速さと、レポートのわかりやすさが助かりました。」</p>
+        <span data-en="Startup founder (demo)">スタートアップ・代表 様（デモ）</span>
+      </article>
+      <article class="rev">
+        <div class="stars" aria-label="星5つ">★★★★★</div>
+        <p data-en="Not just interpreting — we could trust them with the whole local arrangements.">「通訳だけでなく、現地での段取りまでおまかせできた。」</p>
+        <span data-en="Furniture brand, Marketing (demo)">家具ブランド・マーケティング担当 様（デモ）</span>
+      </article>
+    </div>
+    <p class="rev-note" data-en="* Reviews shown are samples for this demo.">※レビューはデモ用のサンプルです。</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow">CONTACT</p>
+      <h2 data-en="Let's start with<br>a conversation.">まずは、<br>お話を聞かせてください。</h2>
+      <p data-en="Tell us what you need — we offer a free online consultation about services, process and fees.">サービス内容や進め方、費用の目安などを、オンラインで無料ご相談いただけます。</p>
+      <dl class="c-info">
+        <div><dt data-en="LOCATION">所在地</dt><dd data-en="Copenhagen, Denmark">デンマーク・コペンハーゲン</dd></div>
+        <div><dt data-en="EMAIL">メール</dt><dd>hello@njc-demo.example</dd></div>
+        <div><dt data-en="HOURS">対応時間</dt><dd data-en="Weekdays 9:00–17:00 (JST)">平日 9:00〜17:00（日本時間）</dd></div>
+      </dl>
+    </div>
+    <div class="c-form reveal" style="--d:.08s">
+      <form id="contactForm" novalidate>
+        <h3 data-en="Free consultation">無料相談のお申し込み</h3>
+        <p class="note" data-en="This is a demo form. Nothing will be sent.">※デモページのため、実際には送信されません。</p>
+        <div class="f-row">
+          <div class="field">
+            <label for="cCo" data-en="Company">会社名</label>
+            <input type="text" id="cCo" name="company" data-en-ph="Example Inc." placeholder="例：株式会社サンプル">
+          </div>
+          <div class="field">
+            <label for="cName" data-en="Your name">お名前 <em data-en="required">必須</em></label>
+            <input type="text" id="cName" name="name" data-en-ph="Hanako Yamada" placeholder="山田 花子">
+            <p class="err" data-for="name"></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cEmail" data-en="Email">メールアドレス <em data-en="required">必須</em></label>
+          <input type="email" id="cEmail" name="email" data-en-ph="you@company.com" placeholder="example@company.com">
+          <p class="err" data-for="email"></p>
+        </div>
+        <div class="field">
+          <label for="cType" data-en="Service of interest">ご関心のあるサービス</label>
+          <select id="cType" name="type">
+            <option data-en="Company visits">企業視察</option>
+            <option data-en="Market research">現地市場調査</option>
+            <option data-en="Business matching">ビジネスマッチング</option>
+            <option data-en="Consulting">現地コンサルティング</option>
+            <option data-en="Translation / Interpreting">翻訳・通訳</option>
+            <option data-en="Other">その他</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cMsg" data-en="Message">ご相談内容 <em data-en="required">必須</em></label>
+          <textarea id="cMsg" name="message" data-en-ph="Tell us about your plans for Denmark." placeholder="例：2027年春にデンマークの食品企業を視察したい"></textarea>
+          <p class="err" data-for="message"></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" data-en="Request a free consultation">無料相談を申し込む</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <span class="ok" aria-hidden="true">✓</span>
+        <h4 data-en="Thank you!">ありがとうございます！</h4>
+        <p id="successMeta"></p>
+        <p data-en="We will get back to you within two business days. (Demo only — nothing was sent.)">内容を確認のうえ、2営業日以内にご連絡いたします。（デモのため実際には送信されていません）</p>
+        <button type="button" id="resetBtn" data-en="Send another inquiry">もう一度申し込む</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="logo" href="#top" aria-label="Nordic Japan Consulting トップ">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 40 40"><circle cx="29" cy="11" r="5.5" fill="#c8102e"/><path d="M5 27 Q20 11 35 27" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M5 30 H35" stroke="#fff" stroke-width="2"/><path d="M13 30 V23 M20 30 V20.5 M27 30 V23" stroke="#fff" stroke-width="1.4" opacity=".8"/></svg>
+          </span>
+          <span class="logo-name">NORDIC JAPAN<small>CONSULTING</small></span>
+        </a>
+        <p data-en="Business support between Japan and Denmark. From Copenhagen, with Japanese care.">日本とデンマークをつなぐビジネスサポート。コペンハーゲンから、日本語のきめ細やかさで。</p>
+      </div>
+      <nav class="foot-nav" aria-label="フッターナビ">
+        <a href="#services" data-en="Services">サービス</a>
+        <a href="#about" data-en="About">会社概要</a>
+        <a href="#works" data-en="Works">実績</a>
+        <a href="#reviews" data-en="Reviews">お客様の声</a>
+        <a href="#contact" data-en="Contact">お問い合わせ</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Nordic Japan Consulting — DEMO SITE</span>
+      <span data-en="Design demo. Company name and details are used as a sample.">本サイトはデザインデモです。会社名・実績・レビューはサンプルです。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  document.documentElement.classList.add('js');
+  var $ = function(s){ return document.querySelector(s); };
+  var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  /* header */
+  var head = $('#head');
+  window.addEventListener('scroll', function(){ head.classList.toggle('scrolled', window.scrollY > 10); }, { passive:true });
+  var nav = $('#nav'), menuBtn = $('#menuBtn');
+  function closeMenu(){ nav.classList.remove('open'); menuBtn.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }
+  menuBtn.addEventListener('click', function(){
+    var on = nav.classList.toggle('open'); menuBtn.classList.toggle('open', on); menuBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){ if (e.target.closest('a')) closeMenu(); });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 760) closeMenu(); });
+
+  /* reveal */
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold:.1, rootMargin:'0px 0px -30px 0px' });
+    $$('.reveal').forEach(function(el){ io.observe(el); });
+  } else { $$('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+
+  /* language toggle */
+  var lang = 'ja';
+  var langBtn = $('#langBtn');
+  var jaTitle = document.title;
+  var jaDesc = document.querySelector('meta[name="description"]').getAttribute('content');
+  function applyLang(){
+    document.documentElement.lang = (lang === 'en') ? 'en' : 'ja';
+    $$('[data-en]').forEach(function(el){
+      if (el.dataset.ja === undefined) el.dataset.ja = el.innerHTML;
+      el.innerHTML = (lang === 'en') ? el.dataset.en : el.dataset.ja;
+    });
+    $$('[data-en-ph]').forEach(function(el){
+      if (el.dataset.jaPh === undefined) el.dataset.jaPh = el.getAttribute('placeholder') || '';
+      el.setAttribute('placeholder', (lang === 'en') ? el.dataset.enPh : el.dataset.jaPh);
+    });
+    $$('option[data-en]').forEach(function(op){
+      if (op.dataset.ja === undefined) op.dataset.ja = op.textContent;
+      op.textContent = (lang === 'en') ? op.dataset.en : op.dataset.ja;
+    });
+    langBtn.textContent = (lang === 'en') ? 'JP' : 'EN';
+    document.title = (lang === 'en') ? 'Nordic Japan Consulting — Bridging Japanese business to Denmark' : jaTitle;
+    document.querySelector('meta[name="description"]').setAttribute('content', (lang === 'en') ? 'Business support between Japan and Denmark: company visits, market research, business matching, translation and interpreting.' : jaDesc);
+  }
+  langBtn.addEventListener('click', function(){
+    lang = (lang === 'en') ? 'ja' : 'en';
+    applyLang();
+  });
+
+  /* contact form */
+  var form = $('#contactForm');
+  function setErr(name, msg){
+    var input = form.querySelector('[name="' + name + '"]');
+    var err = form.querySelector('.err[data-for="' + name + '"]');
+    if (input) input.classList.toggle('invalid', !!msg);
+    if (err){ err.textContent = msg || ''; err.classList.toggle('show', !!msg); }
+  }
+  form.addEventListener('input', function(e){ var n = e.target.getAttribute('name'); if (n) setErr(n, ''); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = true;
+    var en = (lang === 'en');
+    var name = form.elements['name'].value.trim(), email = form.elements['email'].value.trim(), msg = form.elements['message'].value.trim();
+    var co = form.elements['company'].value.trim(), type = form.elements['type'].value;
+    if (!name){ setErr('name', en ? 'Please enter your name.' : 'お名前をご入力ください。'); ok = false; } else setErr('name', '');
+    if (!email){ setErr('email', en ? 'Please enter your email address.' : 'メールアドレスをご入力ください。'); ok = false; }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ setErr('email', en ? 'Please enter a valid email address.' : 'メールアドレスの形式が正しくありません。'); ok = false; }
+    else setErr('email', '');
+    if (!msg){ setErr('message', en ? 'Please enter your message.' : 'ご相談内容をご入力ください。'); ok = false; } else setErr('message', '');
+    if (!ok) return;
+    $('#successMeta').textContent = (en ? 'Inquiry: ' : 'ご相談内容：') + (co ? co + ' / ' : '') + name + (en ? ' — ' : ' 様 — ') + type + (msg ? '（' + msg + '）' : '');
+    form.style.display = 'none';
+    $('#formSuccess').classList.add('show');
+    $('#contact').scrollIntoView({ behavior:'smooth', block:'start' });
+  });
+  $('#resetBtn').addEventListener('click', function(){
+    form.reset();
+    $$('.err').forEach(function(el){ el.classList.remove('show'); el.textContent = ''; });
+    $$('.invalid').forEach(function(el){ el.classList.remove('invalid'); });
+    $('#formSuccess').classList.remove('show');
+    form.style.display = '';
+  });
+
+  $('#year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
